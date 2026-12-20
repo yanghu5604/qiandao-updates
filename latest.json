@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-2.6.apk",
-  "notes": "构建于 2026-12-20 13:11:06",
-  "sha256": "b5015feb12e770d46b6165f4f6a97f4b6d7191129519319489cd4dd982c47394",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-2.7.apk",
+  "notes": "构建于 2026-12-20 19:58:42",
+  "sha256": "674e214d833485e0f90e8b5b9aedaee54181bed5d944a481ba43640c1f1e53f2",
   "size": 265815
 }
