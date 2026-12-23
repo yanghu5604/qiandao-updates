@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "7.5",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-7.5.apk",
-  "notes": "构建于 2026-12-23 21:57:16",
-  "sha256": "5b30e7660d00a123e4f67a1bd6c8c3c6114a24ee7f3f7f0c696ac711471a36be",
+  "versionCode": 67,
+  "versionName": "7.7",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-7.7.apk",
+  "notes": "构建于 2026-12-23 22:06:20",
+  "sha256": "10c9d1b9e3bbd731dfd0993fef405fba1004cf3bc7c9527df542d18272c078b5",
   "size": 324954
 }
