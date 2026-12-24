@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "5.7",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-5.7.apk",
-  "notes": "构建于 2026-12-23 16:35:03",
-  "sha256": "16cb9b06a8630fa1861c46be177361362f52856173f21268d2a04339d05c7a0c",
-  "size": 315344
+  "versionCode": 71,
+  "versionName": "8.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.1.apk",
+  "notes": "福利中心星辰影院新增 CC影视/爱看嘻嘻/咕嘟狗/Deeyy 直达标签，内置浏览器打开",
+  "sha256": "ede4fefe4b6fa41d3ee1013bfe0c388a41d5c9c1a93e29f4f310c4df51125f78",
+  "size": 329086
 }
