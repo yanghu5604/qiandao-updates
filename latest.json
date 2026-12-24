@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "8.3",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.3.apk",
-  "notes": "福利中心星辰影院下方 4 个卡片与星辰影院完全对齐，点击直达内置浏览器",
-  "sha256": "39c9043c9173ca8f9593ec0e6b82a7f9ebf3f8dfe4465ee61aed77ceac29b9bf",
+  "versionCode": 74,
+  "versionName": "8.4",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.4.apk",
+  "notes": "修复星辰影院 4 个直达卡片点击无反应，点击直达内置浏览器",
+  "sha256": "03966c509f3dd63e9d104aae2273b6411adc39a4e5483f2f4ac6f1ac48ca898b",
   "size": 333182
 }
