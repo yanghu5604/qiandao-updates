@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "8.6",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.6.apk",
-  "notes": "修复全屏视频点击后返回首页（播放器崩溃）并改进内置全屏播放",
-  "sha256": "39af4747f0c09897c07ae26123f861f3fa41a306b2dc5c1d134fc47a2a7dd181",
-  "size": 337360
+  "versionCode": 77,
+  "versionName": "8.7",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.7.apk",
+  "notes": "移除导致影视链接跳回首页的注入播放器，恢复稳定浏览器并支持全屏隐藏导航栏",
+  "sha256": "609d536bdbd77d8902f35cef4740a84a19df149899eabdc6790503c3ecb927a8",
+  "size": 333264
 }
