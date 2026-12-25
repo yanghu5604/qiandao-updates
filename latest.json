@@ -1,14 +1,8 @@
 {
-  "versionCode": 91,
-  "versionName": "9.11",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
-  "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
-    "https://api.github.com/repos/yanghu5604/qiandao-updates/contents/qiandao-9.11.apk"
-  ],
-  "notes": "9.11 新增福利中心/应用入口/星辰影院下方 4 个 TV 标签（CC影视/爱看嘻嘻/咕嘟狗/Deeyy），点击直达内置浏览器；修复 9.9 WebViewActivity 崩溃（删除低版本 setMediaPlayback、常亮块改寄存器+异常保护）",
-  "sha256": "67c89ef1f54337f05817754dccb0561a710e82ab71440194e337b94eae57b15e",
-  "size": 349566
+  "versionCode": 92,
+  "versionName": "9.12",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.12.apk",
+  "notes": "影视页右上角菜单(站内搜索/嗅探并全屏播放/清除浏览数据/用外部浏览器打开)全部删除；全屏播放锁定横屏并支持旋转按钮切换横竖屏",
+  "sha256": "37874c64d32fb3617431c5d89b2df9fb8579ad62903a042b15346b67821c8488",
+  "size": 345470
 }
