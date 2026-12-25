@@ -1,14 +1,14 @@
 {
-  "versionCode": 89,
-  "versionName": "9.9",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
+  "versionCode": 90,
+  "versionName": "9.10",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.9.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
+    "https://api.github.com/repos/yanghu5604/qiandao-updates/contents/qiandao-9.10.apk"
   ],
-  "notes": "影视页修复：嗅探并全屏播放可动态抓取 iframe/延迟加载视频；双击暂停、左右快进、上下调音量亮度、进度记忆全部接管；页面常亮+无需手势开始播放",
-  "sha256": "70a7441479a1a450b26150b7b44f673f25e6b92c2a24191b08a3920dfae71010",
+  "notes": "修复 9.9 崩溃：应用入口/最新羊毛链接点击直接回主界面——删除低版本不兼容的 setMediaPlaybackRequiresUserGesture、常亮块改寄存器并加异常保护，MagnetBridge 注入恢复正常",
+  "sha256": "0fe30b8062a2078b0715bf8ae4ee267019475b08d58ffa304844a520347e757f",
   "size": 349566
 }
