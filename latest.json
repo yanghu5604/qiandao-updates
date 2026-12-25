@@ -1,14 +1,14 @@
 {
-  "versionCode": 86,
-  "versionName": "9.6",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
+  "versionCode": 87,
+  "versionName": "9.7",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.6.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.7.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk"
   ],
-  "notes": "修复京东搜索关键词内容错误：params 改用原样 JSON 中文，不再错误百分号编码",
-  "sha256": "11ea12e0cccb74d11edcbac457ee51e5454a3715a88744a3e31b6d4574ccdcf4",
+  "notes": "最新羊毛平台修正：淘宝线报不再跳京东App；解析链接时按线报平台过滤，链接平台优先于线报标签",
+  "sha256": "a64f3ca9a8e89caae3e7ac7062855c011aa2d5e1c70e14573dd5e7b058a20a91",
   "size": 345470
 }
