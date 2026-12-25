@@ -1,8 +1,14 @@
 {
-  "versionCode": 79,
-  "versionName": "8.9",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.9.apk",
-  "notes": "影视站可增删收藏、六项浏览器开关修影视打不开、多平台购物直达、广告拦截、站内搜索、无痕清理、口令识别、进度记忆与手势、手动嗅探全屏播放",
-  "sha256": "3fa8c8f261fb5dac1d26190cf6a6ab8e924964f22265d0337b0d815c129a4240",
+  "versionCode": 80,
+  "versionName": "9.0",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
+  "apkUrls": [
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk"
+  ],
+  "notes": "修复更新下载失败：下载改为多镜像自动回退（ghproxy.net / jsdelivr / gh-proxy / 官方），并校验下载文件确为 APK",
+  "sha256": "7781222fea3a10c58545390443463ff4ac389e896f2cfc82c071cb20ccc60725",
   "size": 345470
 }
