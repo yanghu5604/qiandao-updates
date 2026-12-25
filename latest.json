@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "8.8",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.8.apk",
-  "notes": "删除打不开的咕嘟狗卡片；标签改为「星辰影院」「磁力搜索」",
-  "sha256": "fa04496ffbdd6fa964b9e34902f7e7ebd7f1963ff2da08842759c791af35e816",
-  "size": 333264
+  "versionCode": 79,
+  "versionName": "8.9",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.9.apk",
+  "notes": "影视站可增删收藏、六项浏览器开关修影视打不开、多平台购物直达、广告拦截、站内搜索、无痕清理、口令识别、进度记忆与手势、手动嗅探全屏播放",
+  "sha256": "3fa8c8f261fb5dac1d26190cf6a6ab8e924964f22265d0337b0d815c129a4240",
+  "size": 345470
 }
