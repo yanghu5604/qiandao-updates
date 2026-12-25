@@ -1,14 +1,14 @@
 {
-  "versionCode": 90,
-  "versionName": "9.10",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
+  "versionCode": 91,
+  "versionName": "9.11",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.apk",
-    "https://api.github.com/repos/yanghu5604/qiandao-updates/contents/qiandao-9.10.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.11.apk",
+    "https://api.github.com/repos/yanghu5604/qiandao-updates/contents/qiandao-9.11.apk"
   ],
-  "notes": "修复 9.9 崩溃：应用入口/最新羊毛链接点击直接回主界面——删除低版本不兼容的 setMediaPlaybackRequiresUserGesture、常亮块改寄存器并加异常保护，MagnetBridge 注入恢复正常",
-  "sha256": "0fe30b8062a2078b0715bf8ae4ee267019475b08d58ffa304844a520347e757f",
+  "notes": "9.11 新增福利中心/应用入口/星辰影院下方 4 个 TV 标签（CC影视/爱看嘻嘻/咕嘟狗/Deeyy），点击直达内置浏览器；修复 9.9 WebViewActivity 崩溃（删除低版本 setMediaPlayback、常亮块改寄存器+异常保护）",
+  "sha256": "67c89ef1f54337f05817754dccb0561a710e82ab71440194e337b94eae57b15e",
   "size": 349566
 }
