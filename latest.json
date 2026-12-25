@@ -1,14 +1,14 @@
 {
-  "versionCode": 88,
-  "versionName": "9.8",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
+  "versionCode": 89,
+  "versionName": "9.9",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.8.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.9.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.9.apk"
   ],
-  "notes": "京东线报链接改为官方 productDetail deeplink 直接拉起京东App商品详情页，不再落入内置浏览器",
-  "sha256": "de03f7168c6884a02933ef0a839cb6f3a3b8af8442e86931fdf00a647516a491",
+  "notes": "影视页修复：嗅探并全屏播放可动态抓取 iframe/延迟加载视频；双击暂停、左右快进、上下调音量亮度、进度记忆全部接管；页面常亮+无需手势开始播放",
+  "sha256": "70a7441479a1a450b26150b7b44f673f25e6b92c2a24191b08a3920dfae71010",
   "size": 349566
 }
