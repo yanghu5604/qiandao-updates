@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "8.7",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.7.apk",
-  "notes": "移除导致影视链接跳回首页的注入播放器，恢复稳定浏览器并支持全屏隐藏导航栏",
-  "sha256": "609d536bdbd77d8902f35cef4740a84a19df149899eabdc6790503c3ecb927a8",
+  "versionCode": 78,
+  "versionName": "8.8",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-8.8.apk",
+  "notes": "删除打不开的咕嘟狗卡片；标签改为「星辰影院」「磁力搜索」",
+  "sha256": "fa04496ffbdd6fa964b9e34902f7e7ebd7f1963ff2da08842759c791af35e816",
   "size": 333264
 }
