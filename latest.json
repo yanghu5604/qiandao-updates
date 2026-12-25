@@ -1,14 +1,14 @@
 {
-  "versionCode": 82,
-  "versionName": "9.2",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.2.apk",
+  "versionCode": 83,
+  "versionName": "9.3",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.2.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.2.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.2.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.2.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk"
   ],
-  "notes": "修复京东外部 App 闪退与未安装购物平台打不开：京东统一内置浏览器，其它平台未安装时自动回落内置浏览器网页版",
-  "sha256": "b0df550cc34a500f068dac2756d51fc8ccffa5fb2a274a1351ff3003bbea19c5",
+  "notes": "京东恢复调用外部 App（改用标准 App Link 避免闪退）；修复应用入口添加影视站无法保存",
+  "sha256": "d832863f5fe70c1988225d88a2e507ec90a5495cc0727a1b59d9a61d32b919fe",
   "size": 345470
 }
