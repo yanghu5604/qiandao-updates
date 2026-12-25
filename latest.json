@@ -1,14 +1,14 @@
 {
-  "versionCode": 87,
-  "versionName": "9.7",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
+  "versionCode": 88,
+  "versionName": "9.8",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.7.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.8.apk"
   ],
-  "notes": "最新羊毛平台修正：淘宝线报不再跳京东App；解析链接时按线报平台过滤，链接平台优先于线报标签",
-  "sha256": "a64f3ca9a8e89caae3e7ac7062855c011aa2d5e1c70e14573dd5e7b058a20a91",
-  "size": 345470
+  "notes": "京东线报链接改为官方 productDetail deeplink 直接拉起京东App商品详情页，不再落入内置浏览器",
+  "sha256": "de03f7168c6884a02933ef0a839cb6f3a3b8af8442e86931fdf00a647516a491",
+  "size": 349566
 }
