@@ -1,14 +1,14 @@
 {
-  "versionCode": 81,
-  "versionName": "9.1",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.1.apk",
+  "versionCode": 80,
+  "versionName": "9.0",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.1.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.1.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.1.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.1.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.0.apk"
   ],
-  "notes": "购物全部改为内置浏览器直达（修京东等外部 App 闪退/未安装打不开）；影视进度记忆与手势改为动态接管，站内搜索覆盖购物站",
-  "sha256": "05628c7e4375a1b872fed741f8fcf93e28ae014cc8b8fcee0c23e7244a36c54a",
+  "notes": "修复更新下载失败：下载改为多镜像自动回退（ghproxy.net / jsdelivr / gh-proxy / 官方），并校验下载文件确为 APK",
+  "sha256": "7781222fea3a10c58545390443463ff4ac389e896f2cfc82c071cb20ccc60725",
   "size": 345470
 }
