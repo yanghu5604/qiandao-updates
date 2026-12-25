@@ -1,14 +1,14 @@
 {
-  "versionCode": 83,
-  "versionName": "9.3",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
+  "versionCode": 84,
+  "versionName": "9.4",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.4.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.3.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.3.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.4.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.4.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.4.apk"
   ],
-  "notes": "京东恢复调用外部 App（改用标准 App Link 避免闪退）；修复应用入口添加影视站无法保存",
-  "sha256": "d832863f5fe70c1988225d88a2e507ec90a5495cc0727a1b59d9a61d32b919fe",
+  "notes": "修复商品比价：京东定向拉起 App 搜索；唯品会/苏宁/小红书网页搜索直达地址更新为实测可用链接",
+  "sha256": "e55d5647c4bc7ecb7bcc03afb3dfbbf78e0abe81971cf81f8b8d5931e18c0a30",
   "size": 345470
 }
