@@ -1,8 +1,8 @@
 {
-  "versionCode": 92,
-  "versionName": "9.12",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.12.apk",
-  "notes": "影视页右上角菜单(站内搜索/嗅探并全屏播放/清除浏览数据/用外部浏览器打开)全部删除；全屏播放锁定横屏并支持旋转按钮切换横竖屏",
-  "sha256": "37874c64d32fb3617431c5d89b2df9fb8579ad62903a042b15346b67821c8488",
+  "versionCode": 93,
+  "versionName": "9.13",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.13.apk",
+  "notes": "修复福利中心打开崩溃（补齐缺失的 WelfareActivity$$ExternalSyntheticLambda33 类）；影视菜单全删+全屏横屏+旋转按钮",
+  "sha256": "3153b857e3416c783799fab80e785c2549d42bbea824950067b701e779d926fa",
   "size": 345470
 }
