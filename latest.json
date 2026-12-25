@@ -1,14 +1,14 @@
 {
-  "versionCode": 85,
-  "versionName": "9.5",
-  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.5.apk",
+  "versionCode": 86,
+  "versionName": "9.6",
+  "apkUrl": "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.5.apk",
-    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.5.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.5.apk",
-    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.5.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
+    "https://gcore.jsdelivr.net/gh/yanghu5604/qiandao-updates@main/qiandao-9.6.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk",
+    "https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.6.apk"
   ],
-  "notes": "修复商品比价：京东搜索 deeplink 改用 from=search + 中文直编参数，去除 setPackage；淘宝恢复无 setPackage deeplink 拉起外部 App",
-  "sha256": "0659fed776fa9e2f593bc9fc7098254fe48590635e03363501efea83c5a44ae4",
+  "notes": "修复京东搜索关键词内容错误：params 改用原样 JSON 中文，不再错误百分号编码",
+  "sha256": "11ea12e0cccb74d11edcbac457ee51e5454a3715a88744a3e31b6d4574ccdcf4",
   "size": 345470
 }
