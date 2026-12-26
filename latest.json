@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
+  "versionCode": 91,
   "versionName": "9.10.01",
   "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-9.10.01.apk",
-  "notes": "9.10.01 更新版",
-  "sha256": "de8d60c4f2744326384fffa5cdf8b969171bcf0f5ffd979957b9cb4fa1628b44",
-  "size": 386562
+  "notes": "9.10.01 更新版（versionCode 91，签名与旧版一致，可直接覆盖升级）",
+  "sha256": "5a8972763fd2d82421c1db81a8f008d640be5944430ca4389819deba9d0346a7",
+  "size": 386569
 }
