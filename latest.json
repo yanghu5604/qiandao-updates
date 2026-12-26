@@ -1,8 +1,8 @@
 {
-  "versionCode": 95,
-  "versionName": "1.0",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.0.apk",
-  "notes": "1.0 站内搜索版",
-  "sha256": "606dded5da313e059e24eab027cfa088b93770c361b651767b0ac65000c68086",
+  "versionCode": 96,
+  "versionName": "1.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.apk",
+  "notes": "1.1 站内搜索版",
+  "sha256": "923bae2ea4252b07e0798c7a003a556d701d66d3ae25e4ad801cf1e65503750a",
   "size": 394812
 }
