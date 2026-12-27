@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.1.2",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.2.apk",
-  "notes": "1.1.2 删除商品比价页「京东/淘宝/拼多多/唯品会订单」快捷行；保留磁力搜索修复与平台直达搜索",
-  "sha256": "94e8ca28ef18de5085a581119c96d1c2d11420ad943c8f75f890fc396085185c",
-  "size": 415299
+  "versionCode": 107,
+  "versionName": "1.1.4",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.4.apk",
+  "notes": "1.1.4 影视接口卡片移至应用入口磁力搜索下方；点接口即复制影视仓直用地址(饭太硬/肥猫/多仓/YanG直播m3u)；广告拦截加强：全屏弹窗层猎杀+关闭广告浮层清除+持续轮询",
+  "sha256": "1814fbae2c3e61800a7bbf49670ec6f288fa4811f766f74480a2f1aa4b32c7c2",
+  "size": 419690
 }
