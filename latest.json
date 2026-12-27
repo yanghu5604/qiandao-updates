@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.2.0",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.2.0.apk",
-  "notes": "1.2.0 商品比价新增官方领券中心（淘宝/京东/拼多多一键直达）；更新横幅与管理菜单新增「忽略此版本」开关",
-  "sha256": "84f617538272ad37b8f2e6715e3b762834c8cf5b02e76b2bc05e4131ea785f44",
-  "size": 415529
+  "versionCode": 104,
+  "versionName": "1.1.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.1.apk",
+  "notes": "1.1.1 修复磁力搜索：补回 MagnetBridge JS 桥接方法，点击磁力链接直投鱿鱼下载(com.youyuapp.down)，失败回退选择器/剪贴板",
+  "sha256": "dc5dcaf6c82b3d1cb2c87ee6d3af79bfb0df53424228a78f51cd0fab5f45c3fe",
+  "size": 415299
 }
