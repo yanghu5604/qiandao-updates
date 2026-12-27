@@ -1,8 +1,8 @@
 {
-  "versionCode": 96,
-  "versionName": "1.1",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.apk",
-  "notes": "1.1 站内搜索版",
-  "sha256": "923bae2ea4252b07e0798c7a003a556d701d66d3ae25e4ad801cf1e65503750a",
-  "size": 394812
+  "versionCode": 104,
+  "versionName": "1.1.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.1.apk",
+  "notes": "1.1.1 修复磁力搜索：补回 MagnetBridge JS 桥接方法，点击磁力链接直投鱿鱼下载(com.youyuapp.down)，失败回退选择器/剪贴板",
+  "sha256": "dc5dcaf6c82b3d1cb2c87ee6d3af79bfb0df53424228a78f51cd0fab5f45c3fe",
+  "size": 415299
 }
