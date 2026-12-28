@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "1.1.4",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.4.apk",
-  "notes": "1.1.4 影视接口卡片移至应用入口磁力搜索下方；点接口即复制影视仓直用地址(饭太硬/肥猫/多仓/YanG直播m3u)；广告拦截加强：全屏弹窗层猎杀+关闭广告浮层清除+持续轮询",
-  "sha256": "1814fbae2c3e61800a7bbf49670ec6f288fa4811f766f74480a2f1aa4b32c7c2",
+  "versionCode": 108,
+  "versionName": "1.1.5",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.5.apk",
+  "notes": "1.1.5 影视入口页整合为单卡片并铺满全屏；影视站列表超出可上下滑动；删除常用福利入口；磁力搜索图标修复；资源雷达加本地缓存秒开+超时放宽30秒+gzip压缩",
+  "sha256": "4de38c5401d7348f0fd1dac1a1bc22b4910d88fc349244e79875f602790a38dd",
   "size": 419690
 }
