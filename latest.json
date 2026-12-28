@@ -2,7 +2,7 @@
   "versionCode": 108,
   "versionName": "1.1.5",
   "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.5.apk",
-  "notes": "1.1.5 影视入口页整合为单卡片并铺满全屏；影视站列表超出可上下滑动；删除常用福利入口；磁力搜索图标修复；资源雷达加本地缓存秒开+超时放宽30秒+gzip压缩",
-  "sha256": "4de38c5401d7348f0fd1dac1a1bc22b4910d88fc349244e79875f602790a38dd",
+  "notes": "1.1.5 修复自动更新的安装包 SHA-256 校验条件写反（此前校验失效，现在下载后会真正校验，不匹配自动删除并提示）",
+  "sha256": "7afab57d85a56392ef217e54c4013a4ad6982aeb779b0fa3d392ec3a5883468d",
   "size": 419690
 }
