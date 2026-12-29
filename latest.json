@@ -2,7 +2,7 @@
   "versionCode": 109,
   "versionName": "1.1.6",
   "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.6.apk",
-  "notes": "1.1.6 修复返回键处理；修复在线更新的下载校验代码缺陷（旧包检查更新后点下载会闪退的根因）；已统一重签可直接覆盖安装",
-  "sha256": "1f5478959330d00b22b942a331a43af977ca73133deff681edd9f11f3eed9250",
+  "notes": "1.1.6 播放器返回键修复；修复在线更新下载校验代码（此前下载环节闪退根因）；SHA-256 完整性校验生效；可直接覆盖安装",
+  "sha256": "a1f1227415d1052a6adc9b06ba648055c83c67e2710dd8cd193918dbbf17eec3",
   "size": 419690
 }
