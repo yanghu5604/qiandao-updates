@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "1.1.9",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.9.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.9 更多菜单「用外部浏览器打开」与「复制当前网址」功能互换并恢复名副其实；保留返回键修复与在线更新下载失败浏览器兜底；SHA-256 完整性校验生效；可直接覆盖安装",
-  "sha256": "cbc8fa3436ac5a7da9143e633c4063860ef3cfcf78a3991fab2424aa1d34fb46",
-  "size": 419675
+  "versionCode": 113,
+  "versionName": "1.1.10",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.10.apk?sharecode=TEUC4VCCUQ",
+  "notes": "1.1.10 更多菜单全新改版：底部圆角卡片、彩色图标、分组排版与关闭按钮；新增「收藏到首页」；更新下载改为直接打开浏览器，不再闪退或卡 0%；保留返回键修复与菜单功能互换；SHA-256 完整性校验生效；可直接覆盖安装",
+  "sha256": "b8c2dba66543bad547930ccf8f91cef92476c03e01db81de43627a7e07ad5b79",
+  "size": 427925
 }
