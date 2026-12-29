@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "1.1.11",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.11.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.11 桌面小部件精致改版：删除提示文字，改为半透明磨砂圆角卡片与天气/签到胶囊布局；修复更多菜单全部功能失效问题；保留福利中心返回键逐页回退、更新下载浏览器兜底与 SHA-256 完整性校验；原证书签名，可直接覆盖安装",
-  "sha256": "314a73a744c554db659b6eb94a4eb00159d20a765ceea71b80145f6e3895c821",
-  "size": 432178
+  "versionCode": 115,
+  "versionName": "1.1.12",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.12.apk?sharecode=TEUC4VCCUQ",
+  "notes": "1.1.12 撤销桌面小部件改版，恢复原小部件样式；保留更多菜单全部功能修复、福利中心返回键逐页回退、更新下载浏览器兜底与 SHA-256 完整性校验；原证书签名，可直接覆盖安装",
+  "sha256": "a4fed4206307ded8823cd98b5be4fb0ad709c66ef0c46ec3d35c33fc3dcd5626",
+  "size": 427925
 }
