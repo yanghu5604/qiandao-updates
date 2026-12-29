@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "1.1.6",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.6.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.6 返回键修复：福利中心左上角返回直接回福利中心，系统返回键逐页回退网页；含播放器返回键与在线更新下载校验修复；SHA-256 完整性校验生效；可直接覆盖安装",
-  "sha256": "3ef0c0bf7828a005544845998d19e45467c80c59ab1bdf6bd914b28ea0a5164a",
+  "versionCode": 110,
+  "versionName": "1.1.7",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.7.apk?sharecode=TEUC4VCCUQ",
+  "notes": "1.1.7 更多菜单新增「复制当前网址」；保留福利中心左上角返回直接回福利中心、系统返回键逐页回退网页；含播放器返回键与在线更新下载校验修复；SHA-256 完整性校验生效；可直接覆盖安装",
+  "sha256": "56e51400dda6188677b7ea28e3b066bb56f2d4244161c5db549e53f073f5ed00",
   "size": 419675
 }
