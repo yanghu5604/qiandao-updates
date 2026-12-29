@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.5",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.5.apk",
-  "notes": "1.1.5 修复自动更新的安装包 SHA-256 校验条件写反（此前校验失效，现在下载后会真正校验，不匹配自动删除并提示）",
-  "sha256": "7afab57d85a56392ef217e54c4013a4ad6982aeb779b0fa3d392ec3a5883468d",
+  "versionCode": 109,
+  "versionName": "1.1.6",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yanghu5604/qiandao-updates/main/qiandao-1.1.6.apk",
+  "notes": "1.1.6 修复返回键处理；已统一重签为与原版相同签名，可直接覆盖安装，无需卸载",
+  "sha256": "bb57ae7be287fc05440e76ec709ec2397ff703afcf592bf565a1837c5cec78b8",
   "size": 419690
 }
