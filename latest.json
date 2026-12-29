@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "1.1.8",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.8.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.8 修复在线更新下载失败问题：下载失败自动打开浏览器下载并修正错误提示；更多菜单新增「复制当前网址」；福利中心左上角返回直接回福利中心，系统返回键逐页回退网页；SHA-256 校验生效；可直接覆盖安装",
-  "sha256": "ea8bdc3259255af1fab33ad8734e08ba1950f6d47fd23dd621dd65c5ac107b4f",
+  "versionCode": 112,
+  "versionName": "1.1.9",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.9.apk?sharecode=TEUC4VCCUQ",
+  "notes": "1.1.9 更多菜单「用外部浏览器打开」与「复制当前网址」功能互换并恢复名副其实；保留返回键修复与在线更新下载失败浏览器兜底；SHA-256 完整性校验生效；可直接覆盖安装",
+  "sha256": "cbc8fa3436ac5a7da9143e633c4063860ef3cfcf78a3991fab2424aa1d34fb46",
   "size": 419675
 }
