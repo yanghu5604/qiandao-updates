@@ -1,8 +1,8 @@
 {
-  "versionCode": 116,
-  "versionName": "1.1.13",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.13.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.13 主页顶部四圆高清图标改版（24dp 正圆、不裁切、便签角标完整显示、整体左移防遮挡）；实时天气弹窗改为紧凑布局与横向 7 日卡片；保留更多菜单功能修复、备忘录、首页优化、长按删除、福利中心返回键逐页回退与更新下载浏览器兜底；原证书签名，可直接覆盖安装",
-  "sha256": "12987d45d43ee813f9832669b18ce08d272212b4458d4b12cfae8f94f6bc3e0d",
-  "size": 470526
+  "versionCode": 117,
+  "versionName": "1.1.14",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.14.apk?sharecode=TEUC4VCCUQ",
+  "notes": "1.1.14 修复实时天气弹窗点击闪退；右上角 × 关闭；未来 7 天全部显示；裁减底部约 120px 空白；下方切换城市与系统天气两菜单对称（浅蓝底色不变）；保留主页四圆高清图标、便签角标修复、备忘录、首页优化、更多菜单功能修复与福利中心返回键逐页回退；原证书签名，可直接覆盖安装",
+  "sha256": "4843bf3395186831e3a6ee79dd6c610dff036462b1de4ac740223e963e1171dd",
+  "size": 470680
 }
