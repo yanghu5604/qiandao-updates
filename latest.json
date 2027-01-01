@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "1.1.15",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.15.apk?sharecode=TEUC4VCCUQ",
-  "notes": "1.1.15 新增影视大全：10 条公开线路自动切换、搜索跨源聚合、支持站内搜索联动影视大全；修复播放器选集与自动下一集，短剧竖屏播放；福利中心影视大全移至磁力搜索上方；原证书签名，可直接覆盖安装",
-  "sha256": "ecaa5cfa259ef0ffdea5628b083e0ab89dac64169374eeb99567e160139083bf",
-  "size": 491284
+  "versionCode": 119,
+  "versionName": "1.1.16",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.16.apk?sharecode=TEUC4VCCUQ",
+  "notes": "拾光 1.1.16：应用正式更名「拾光」，启用雾白清透玻璃面板新图标；保留影视大全多线路、站内搜索联动、选集与自动下一集修复；原证书签名，可直接覆盖安装",
+  "sha256": "2bd3327119f1281315d49fefdffa11d596720cdfa429f05faef0ee66006b48db",
+  "size": 601876
 }
