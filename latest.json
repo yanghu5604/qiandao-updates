@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "1.1.18",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.18.apk?sharecode=TEUC4VCCUQ",
-  "notes": "拾光 1.1.18：修复网盘直链下载失败——下载前自动解开 CDN 验证与多重跳转拿到真实直链并携带验证 Cookie，允许 http 直链下载；解析结果新增文件大小展示，打不穿验证时引导浏览器打开；原证书签名，可直接覆盖安装",
-  "sha256": "06e90ed23d422efb3d8c1b8a2ed8edeb9b39e425fa7f4e2de4d75eff057b3660",
-  "size": 614235
+  "versionCode": 122,
+  "versionName": "1.1.19",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.19.apk?sharecode=TEUC4VCCUQ",
+  "notes": "拾光 1.1.19：移除网盘直链解析功能，恢复至 1.1.16 功能集（保留拾光名称、雾白清透新图标、影视大全多线路与站内搜索联动）；原证书签名，可直接覆盖安装",
+  "sha256": "c041413a9d31fa4a7f90cd9260f4076441cb2f67b9e7c4cafe9965c83be9df70",
+  "size": 601876
 }
