@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "1.1.19",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.19.apk?sharecode=TEUC4VCCUQ",
-  "notes": "拾光 1.1.19：移除网盘直链解析功能，恢复至 1.1.16 功能集（保留拾光名称、雾白清透新图标、影视大全多线路与站内搜索联动）；原证书签名，可直接覆盖安装",
-  "sha256": "c041413a9d31fa4a7f90cd9260f4076441cb2f67b9e7c4cafe9965c83be9df70",
-  "size": 601876
+  "versionCode": 123,
+  "versionName": "1.1.20",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.20.apk?sharecode=TEUC4VCCUQ",
+  "notes": "拾光 1.1.20：全新雾白清透界面——福利中心五标签全界面美化、全局配色统一、签到热力图雾蓝重绘；影视大全多线路与站内搜索联动等功能保持不变；原证书签名，可直接覆盖安装",
+  "sha256": "b678b32ed4984c620b6ac1878154e61c1313dc16229377b206b791c8bd0b1a62",
+  "size": 628960
 }
