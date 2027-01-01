@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "1.1.17",
-  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.17.apk?sharecode=TEUC4VCCUQ",
-  "notes": "拾光 1.1.17：福利中心新增「网盘直链解析」，粘贴分享链接自动识别提取码，双线路转直链，支持蓝奏云/夸克/UC/123/移动云/小飞机/城通等，支持文件夹列表、复制、系统下载、在线播放与历史记录；原证书签名，可直接覆盖安装",
-  "sha256": "94242363efeb81149152cd41a1c7fc4df8899bad40b139aab3ae32e029a2c7d9",
-  "size": 610139
+  "versionCode": 121,
+  "versionName": "1.1.18",
+  "apkUrl": "https://ab483ad031097ddc1.app.workbuddy.host/qiandao-1.1.18.apk?sharecode=TEUC4VCCUQ",
+  "notes": "拾光 1.1.18：修复网盘直链下载失败——下载前自动解开 CDN 验证与多重跳转拿到真实直链并携带验证 Cookie，允许 http 直链下载；解析结果新增文件大小展示，打不穿验证时引导浏览器打开；原证书签名，可直接覆盖安装",
+  "sha256": "06e90ed23d422efb3d8c1b8a2ed8edeb9b39e425fa7f4e2de4d75eff057b3660",
+  "size": 614235
 }
